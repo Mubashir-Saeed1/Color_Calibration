@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.tflite
+*.h5
+*.keras
+*.vscode
